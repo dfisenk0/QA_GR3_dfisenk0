@@ -40,7 +40,7 @@ QA_GR3/
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/dfisenk0/QA_GR3_solution.git
+git clone https://github.com/dfisenk0/QA_GR3_dfisenk0.git
 cd QA_GR3_solution
 ```
 

@@ -24,3 +24,8 @@ htmlcov/
 
 # Git
 .git/
+
+allure-results/
+allure-report/
+
+report.html

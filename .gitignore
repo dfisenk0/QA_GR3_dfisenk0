@@ -27,3 +27,5 @@ htmlcov/
 
 allure-results/
 allure-report/
+
+report.html
